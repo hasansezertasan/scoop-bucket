@@ -1,5 +1,5 @@
 [tools]
-"pipx:cobo" = "0.6.0"
+"pipx:cobo" = "0.6.1"
 action-validator = "0.9.0"
 actionlint = "1.7.12"
 # Provides `python` for the tasks below. `python3` isn't reliable on
