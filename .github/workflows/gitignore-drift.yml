@@ -32,7 +32,7 @@ jobs:
       - name: Sync Cobo fragments and open a PR
         # The action runs the Cobo release that ships at its own ref, so Renovate
         # bumps it as an ordinary action digest.
-        uses: hasansezertasan/cobo@1acfd57dbd67a6de4508a0924504cb5d5d5c15e0  # v0.6.0
+        uses: hasansezertasan/cobo@dd28472d0041079252649484ebbcbb72a160ad6c  # v0.6.1
         with:
           pr-title: "chore: sync Cobo-managed boilerplate"
           # The action's default, cobo/update-fragments, fails check-branch-name.yml.
