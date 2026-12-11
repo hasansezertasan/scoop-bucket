@@ -46,7 +46,7 @@ jobs:
             } >> "${GITHUB_OUTPUT}"
             exit 1
           fi
-      - uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88  # v3.0.5
+      - uses: marocchino/sticky-pull-request-comment@ce9fea08e4be7d9049893dc16adce10d344b6b2c  # v4.0.0
         # The previous step fails on a bad branch name, which would stop the
         # workflow; this condition lets the comment step still run.
         if: always() && (steps.lint_branch_name.outputs.error_message != null)
@@ -64,7 +64,7 @@ jobs:
             ```
       # Delete the previous comment once the branch name is fixed.
       - if: ${{ steps.lint_branch_name.outputs.error_message == null }}
-        uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88  # v3.0.5
+        uses: marocchino/sticky-pull-request-comment@ce9fea08e4be7d9049893dc16adce10d344b6b2c  # v4.0.0
         with:
           header: branch-name-lint-error
           delete: true
